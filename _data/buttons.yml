@@ -9,3 +9,13 @@ b01.gif:
   alt: "green alien associated with lisp having five eyes waves a triangular flag that reads Drew"
   link: "https://drewsh.com/"
   txt: "Cool person, go to their site for lots of computer nerd stuff."
+
+b02.gif: 
+  alt: "A white background with 88 x 31 written on it: representing the size of the button."
+  link: "https://cyber.dabamos.de/88x31/"
+  txt: "88x31 buttons repo! You'll likely find a lot of cool sites here."
+
+b03.gif:
+  alt: "A grey background with a library icon and text that reads 'Preserve'."
+  link: "https://archive.org/"
+  txt: "The Internet Archive! Is it really surprising that I vibe with Universal Access to All Knowledge?"
