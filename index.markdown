@@ -4,9 +4,6 @@
 
 layout: home
 ---
-<head>
-<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-</head>
 <h2>Blog Posts</h2>
 <ul class="post-list">
 {% assign blog_pages = site.pages | where_exp: "p", "p.path contains 'blogs/'" | sort: "date" | reverse %}
